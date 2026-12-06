@@ -25,6 +25,7 @@ Power BI: To create a dashboard and present the findings.
 
 **Dataset Description**
 The project uses multiple business tables representing different areas of D2C operations.
+
 **Table	Description**
 Customers-	Customer-related information
 Orders-	Order details and delivery information
@@ -48,6 +49,7 @@ Date functions to analyse customer activity, order timelines and sales trends.
 CASE statements to apply business conditions and classifications.
 
 **Key Areas Covered**
+
 **1. Customer Analysis**
 Looked at repeat purchases, customer activity, high-value customers and customers who had not purchased in the last 60 days.
 
@@ -85,5 +87,7 @@ SQL File – Contains the queries written for all 11 business questions.
 Power BI File – Contains the dashboard created for the project.
 
 **About Me**
+
 Tanaya Nandanwar
+
 Data Analyst | SQL | Power BI | Excel | Python
