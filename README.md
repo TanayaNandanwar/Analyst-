@@ -27,14 +27,23 @@ Power BI: To create a dashboard and present the findings.
 The project uses multiple business tables representing different areas of D2C operations.
 
 **Table	Description**
+
 Customers-	Customer-related information
+
 Orders-	Order details and delivery information
+
 Order_Items-	Products, quantities and prices within orders
+
 Products-	Product details and categories
+
 Website_Sessions-	Customer website activity
+
 Inventory	Product- stock availability
+
 Vendors-	Vendor-related information
+
 Fulfillment-	Order fulfilment and delivery information
+
 Marketing_Campaigns- Marketing campaign information
 
 **What I Worked On**
