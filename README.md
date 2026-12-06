@@ -49,12 +49,18 @@ Marketing_Campaigns- Marketing campaign information
 **What I Worked On**
 
 I worked on 11 business-related questions using SQL.
+
 During the analysis, I used:
 Joins to combine information from different tables.
+
 CTEs to break down complex queries.
+
 Window functions to rank customers and analyse their purchase patterns.
+
 Aggregate functions to calculate sales, revenue and other business metrics.
+
 Date functions to analyse customer activity, order timelines and sales trends.
+
 CASE statements to apply business conditions and classifications.
 
 **Key Areas Covered**
